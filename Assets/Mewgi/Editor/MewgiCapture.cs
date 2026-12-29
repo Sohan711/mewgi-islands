@@ -11,7 +11,7 @@ public static class MewgiCapture
     /// <project>/Submission/<section>/Zone 0x ..., created when missing
     public static string OutputFolder(string section, bool green)
     {
-        var dir = Path.Combine(Directory.GetParent(Application.dataPath).FullName, "Submission", "Vedant Gurjar \u2013 3D Unity Artist Test", section.Replace(" - ", " \u2013 "), green ? "Zone 01 - Green Island" : "Zone 02 - Desert Island");
+        var dir = Path.Combine(Directory.GetParent(Application.dataPath).FullName, "Submission", "Sohan \u2013 3D Unity Artist Test", section.Replace(" - ", " \u2013 "), green ? "Zone 01 - Green Island" : "Zone 02 - Desert Island");
         Directory.CreateDirectory(dir);
         return dir;
     }

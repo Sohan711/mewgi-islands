@@ -1,6 +1,6 @@
 # Mewgi Islands: 3D Game Artist Technical Test
 
-Two stylized, mobile-friendly island zones made in Unity URP by Vedant Gurjar.
+Two stylized, mobile-friendly island zones made in Unity URP by Sohan.
 
 ![Green Island](Docs/GreenIsland.png)
 ![Desert Island](Docs/DesertIsland.png)
@@ -51,6 +51,6 @@ Small plants, bushes and rocks are merged into a few meshes in the scenes. Their
 ## Tools and credits
 
 - Unity 6 and Blender.
-- Art direction, review and scene adjustments by Vedant Gurjar.
+- Art direction, review and scene adjustments by Sohan.
 - Models, shaders and editor tools were made with the help of an AI assistant (Claude).
 - No paid, third-party or restricted assets are included.
